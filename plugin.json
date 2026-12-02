@@ -13,7 +13,7 @@
   "entry": {
     "module": "stitch_relaycheck"
   },
-  "capabilities": [],
+  "capabilities": ["secrets.read"],
   "outputs": [],
   "signature": "",
   "description": {
