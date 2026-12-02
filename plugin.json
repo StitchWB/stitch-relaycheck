@@ -197,11 +197,13 @@
       },
       {
         "name": "check_endpoint",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "save_target",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["secret_access", "plugin_data_mutation"]
       },
       {
         "name": "list_targets",
@@ -209,27 +211,33 @@
       },
       {
         "name": "check_target",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "verify_model",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "detect_watering",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "get_balance",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "scan_security",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "delete_target",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["plugin_data_mutation"]
       },
       {
         "name": "list_reports",
@@ -253,19 +261,23 @@
       },
       {
         "name": "set_settings",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["plugin_data_mutation"]
       },
       {
         "name": "measure_performance",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "start_audit_job",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "run_full_audit",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["network_egress"]
       },
       {
         "name": "get_job",
@@ -281,7 +293,8 @@
       },
       {
         "name": "holone_deep_scan",
-        "readonly": false
+        "readonly": false,
+        "riskCategories": ["host_execution", "network_egress"]
       }
     ],
     "ui": {
